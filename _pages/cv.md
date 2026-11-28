@@ -70,14 +70,8 @@ redirect_from:
 <p>
 <b>T. Koide, Bhim B. Biswa.</b>
 Japanese Patent
-<a href="https://worldwide.espacenet.com/patent/search/family/093589448/publication/JP7946356B2"
-style="color:#3B528B;" target="_blank" rel="noopener noreferrer">
-JP7946356B2</a> (2026).
-Granted in Japan following the PCT application
-<a href="https://worldwide.espacenet.com/patent/search/family/093589448/publication/WO2024242147A1"
-style="color:#3B528B;" target="_blank" rel="noopener noreferrer">
-PCT/JP2024/018885 (WO2024242147A1)</a>.
-An option agreement was entered into with Morinaga Milk Industry in November 2024.
+<a href="https://worldwide.espacenet.com/patent/search/family/093589448/publication/JP7946356B2" style="color:#3B528B;" target="_blank" rel="noopener noreferrer"> JP7946356B2</a> (2026).
+Granted in Japan following the PCT application <a href="https://worldwide.espacenet.com/patent/search/family/093589448/publication/WO2024242147A1" style="color:#3B528B;" target="_blank" rel="noopener noreferrer"> PCT/JP2024/018885 (WO2024242147A1)</a>. An option agreement was entered into with Morinaga Milk Industry in November 2024.
 </p>
 
 ------
