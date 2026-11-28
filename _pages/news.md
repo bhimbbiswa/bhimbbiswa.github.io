@@ -42,6 +42,16 @@ body {
 </style>
 
 ------
+### <span class="highlight">November 2026</span>
+
+<p>
+A patent arising from my doctoral research on the gut microbiome
+and animal behaviour has been granted in Japan
+(<a href="https://worldwide.espacenet.com/patent/search/family/093589448/publication/JP7946356B2?q=JP7946356B2"
+target="_blank" rel="noopener noreferrer">JP7946356B2</a>).
+</p>
+
+------
 
 ### <span class="highlight">September 2026</span>
 
