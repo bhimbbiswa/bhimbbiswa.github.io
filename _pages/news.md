@@ -52,17 +52,17 @@ On 02 December 2026, I presented a flash talk and poster at the
 <div class="news-photo-grid">
   <img
     src="/images/Flash_Talk_genom_inofrmatics.png"
-    alt="Flash talk at Poster presentation at the Genome Informatics 2026"
+    alt="Flash talk at Poster presentation at the Genome Informatics conference 2026"
     style="object-position:center;">
 
   <img
     src="/images/Poster_genome_informatics.jpg"
-    alt="Poster presentation at the Genome Informatics 2026"
+    alt="Poster presentation at the Genome Informatics conference 2026"
     style="object-position:center 40%;">
 </div>
 
 <p style="font-size:0.8em; color:#666; text-align:center; margin-top:-0.5em;">
-Flash talk and poster presentation of the MycoMAPS project at Annual Research Day 2026.
+Flash talk and poster presentation of the Genome Informatics conference 2026.
 </p>
 
 ------
