@@ -51,7 +51,7 @@ On 02 December 2026, I presented a flash talk and poster at the
 
 <div class="news-photo-grid">
   <img
-    src="/images/Medicine_Annual_Flash_talk.jpeg"
+    src="/images/Flash_Talk_genom_inofrmatics.png"
     alt="Flash talk at Poster presentation at the Genome Informatics 2026"
     style="object-position:center;">
 
