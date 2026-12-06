@@ -45,7 +45,7 @@ body {
 ### <span class="highlight">December 2026</span>
 <p>
 On 02 December 2026, I presented a flash talk and poster at the
-<strong>Genome Informatics</strong>, at Wellcome Genome Campus, UK.
+<strong>Genome Informatics</strong> conference, at Wellcome Genome Campus, UK.
 
 </p>
 
@@ -64,6 +64,8 @@ On 02 December 2026, I presented a flash talk and poster at the
 <p style="font-size:0.8em; color:#666; text-align:center; margin-top:-0.5em;">
 Flash talk and poster presentation of the MycoMAPS project at Annual Research Day 2026.
 </p>
+
+------
 
 ### <span class="highlight">November 2026</span>
 
