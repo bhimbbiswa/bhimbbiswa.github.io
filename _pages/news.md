@@ -6,9 +6,6 @@ author_profile: true
 ---
 
 <style>
-body {
-  text-align: justify;
-}
 
 .highlight {
   color: #440154;
