@@ -4,7 +4,6 @@ title: "Awards and Grants"
 permalink: /awardsgrants/
 author_profile: true
 ---
-<style> body {text-align: justify} </style> <!-- Justify text. -->
 
 ------
 
