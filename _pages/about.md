@@ -1,7 +1,7 @@
 ---
 permalink: /
-title: "Welcome!"
-excerpt: "About me"
+title: "Gut fungi, microbes and the brain"
+excerpt: "Bhim B. Biswa — postdoctoral researcher at the University of Cambridge working on gut metagenomics, the gut mycobiome and the gut–brain axis."
 author_profile: true
 redirect_from: 
   - /about/
