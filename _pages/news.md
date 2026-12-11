@@ -8,7 +8,7 @@ author_profile: true
 <style>
 
 .highlight {
-  color: #440154;
+  color: #0F6E56;
   font-weight: bold;
 }
 
