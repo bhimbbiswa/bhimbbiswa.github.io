@@ -39,11 +39,7 @@ redirect_from:
 }
 </style>
 
-I am a Postdoctoral Research Associate at the <a href="https://pedicordlab.com" target="_blank" rel="noopener noreferrer">Pedicord Lab</a>, University of Cambridge, working at the intersection of computational metagenomics and gut-brain biology. My research programme centres on developing and deploying **population-scale shotgun metagenomics pipelines** — including reference database construction and rigorous benchmarking — to profile under-characterised components of the gut microbiome and link them to neurological and behavioural phenotypes.
-
-I completed my PhD in Genetics in 2024 at the National Institute of Genetics, Japan, under the supervision of <a href="https://sites.google.com/view/mgrl-koide-lab/home" target="_blank" rel="noopener noreferrer">Dr. Tsuyoshi Koide</a>. My doctoral research investigated how the gut microbiome contributes to tameness and domestication-related behaviour in mice, including the identification of a gut bacterium with causal effects on tameness behaviour. This work resulted in a granted Japanese patent (<a href="https://worldwide.espacenet.com/patent/search/family/093589448/publication/JP7946356B2?q=JP7946356B2" target="_blank" rel="noopener noreferrer">JP7946356B2</a>) and an option agreement with Morinaga Milk Industry.
-
-My research combines experimental and computational approaches, spanning molecular biology, microbiology, mouse behavioural phenotyping, metagenome assembly, genome binning, phylogenomics, and HPC-scale pipeline development. I have worked with bacterial, viral, and eukaryotic metagenome-assembled genomes and develop specialised reference datasets and scalable computational workflows for microbiome research.
+I am a Postdoctoral Research Associate at the <a href="https://pedicordlab.com" target="_blank" rel="noopener noreferrer">Pedicord Lab</a>, University of Cambridge. I build **population-scale shotgun metagenomics pipelines** and reference databases to study under-characterised members of the gut microbiome — especially fungi — and how they influence the brain and behaviour.
 
 <div class="research-cards">
   <div class="rcard">
@@ -64,4 +60,6 @@ My research combines experimental and computational approaches, spanning molecul
   </div>
 </div>
 
-Feel free to reach out for inquiries or collaborations: <a href="mailto:bbb27@cam.ac.uk">bbb27[at]cam.ac.uk</a>
+**Background.** I completed my PhD in Genetics (2024) at the National Institute of Genetics, Japan, with <a href="https://sites.google.com/view/mgrl-koide-lab/home" target="_blank" rel="noopener noreferrer">Dr. Tsuyoshi Koide</a>, where I identified a gut bacterium with causal effects on tameness behaviour in mice. This work led to a granted Japanese patent (<a href="https://worldwide.espacenet.com/patent/search/family/093589448/publication/JP7946356B2?q=JP7946356B2" target="_blank" rel="noopener noreferrer">JP7946356B2</a>) and an option agreement with Morinaga Milk Industry.
+
+I'm always happy to hear about collaborations — email me at <a href="mailto:bbb27@cam.ac.uk">bbb27@cam.ac.uk</a>.
