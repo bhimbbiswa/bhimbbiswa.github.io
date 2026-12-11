@@ -4,7 +4,6 @@ title: "Publications"
 permalink: /publications/
 author_profile: true
 ---
-<style> body {text-align: justify} </style> <!-- Justify text. -->
 <style>
     .highlight {
     color: #2E8B57; /* Forest green */
