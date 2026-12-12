@@ -44,7 +44,7 @@ redirect_from:
     <td style="border: none;">
       <b>Ph.D. in Genetics</b>, <a href="https://www.nig.ac.jp/nig/" style="color:#0F6E56">ROIS-National Institute of Genetics</a>, Mishima, Japan<br>
       Degree awarded by <a href="https://www.soken.ac.jp/en/" style="color:#0F6E56">The Graduate University for Advanced Studies, SOKENDAI</a>, Japan<br>
-      Advisor: <span style="color:#1D9E75;">Dr. Tsuyoshi Koide</span><br>
+      Advisor: <span style="color:#0F6E56;">Dr. Tsuyoshi Koide</span><br>
       Dissertation thesis: Role of gut bacteria in domestication of mice<br>
     </td>
   </tr>
