@@ -7,7 +7,7 @@
 
 # Site Settings
 locale                   : "en-US"
-title                    : "Bhim B Biswa"
+title                    : "Bhim B. Biswa"
 title_separator          : "-"
 name                     : &name "Bhim B. Biswa"
 description              : &description "Postdoctoral Research Associate"
@@ -80,7 +80,7 @@ analytics:
 
 # Site Author
 author:
-  name             : "Bhim B Biswa"
+  name             : "Bhim B. Biswa"
   avatar           : "profile.png"
   bio              : "Postdoctoral Research Associate"
   location         : "Cambridge, UK"
