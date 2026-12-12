@@ -11,10 +11,19 @@ redirect_from:
 
 .research-cards {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: 1fr;
   gap: 12px;
   margin: 1.5em 0 2em 0;
 }
+@media (min-width: 600px) {
+  .research-cards { grid-template-columns: 1fr 1fr; }
+  .research-cards .rcard:last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
+@media (min-width: 1300px) {
+  .research-cards { grid-template-columns: repeat(3, 1fr); }
+  .research-cards .rcard:last-child:nth-child(odd) { grid-column: auto; }
+}
+  
 .rcard {
   border: 1px solid #9FE1CB;
   border-left: 4px solid #1D9E75;
@@ -45,10 +54,6 @@ I am a Postdoctoral Research Associate at the <a href="https://pedicordlab.com" 
   <div class="rcard">
     <div class="rcard-title">Eukaryotic Metagenomics</div>
     <p>Developing reference databases and benchmarked pipelines for profiling fungal and other eukaryotic components of the gut microbiome from shotgun sequencing data.</p>
-  </div>
-  <div class="rcard">
-    <div class="rcard-title">HPC-Scale Computational Workflows</div>
-    <p>Building reproducible, scalable Snakemake workflows for population-scale metagenomic analysis across tens of thousands of samples on HPC infrastructure.</p>
   </div>
   <div class="rcard">
     <div class="rcard-title">Gut–Brain Axis</div>
