@@ -15,7 +15,7 @@ Doctoral fellowship with research grant support funded by the Japan Science and 
 
 * <span style="color:#1D9E75">Monbukagakusho Honors Scholarship</span> <span style="color:#666">(*Oct 2021 – Mar 2022*)</span> from Japan Student Services Organization (JASSO) for doctoral studies <a class="pub-link" href="https://www.jasso.go.jp/en/ryugaku/scholarship_j/shoreihi/about.html" target="_blank" rel="noopener">Scholarship</a>
 
-* <span style="color:#1D9E75">Academic Scholarship</span> <span style="color:#666">(*Aug 2014 – Jul 2016*)</span> from Dept. of Biotechnology, Govt. of India for pursuing M. Sc. at Tezpur University <a class="pub-link" href="http://www.tezu.ernet.in/dmbbt/" target="_blank" rel="noopener">Tezpur University</a>
+* <span style="color:#1D9E75">Academic Scholarship</span> <span style="color:#666">(*Aug 2014 – Jul 2016*)</span> from Dept. of Biotechnology, Govt. of India for pursuing M. Sc. at Tezpur University <a class="pub-link" href="https://www.tezu.ernet.in/dmbbt/" target="_blank" rel="noopener">Tezpur University</a>
 
 
 ## <span style="font-variant:small-caps;"><span style="color:#0F6E56">**Awards**</span></span>
