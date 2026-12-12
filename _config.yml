@@ -66,10 +66,15 @@ og_image                 : "og-image.jpg"# Open Graph/Twitter default site image
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
-  type                   : # Person or Organization (defaults to Person)
+  type                   : Person
   name                   : # If the user or organization name differs from the site's name
   links: # An array of links to social media profiles
-
+    - "https://orcid.org/0000-0002-5582-3982"
+    - "https://scholar.google.com/citations?user=HHzuE00AAAAJ"
+    - "https://github.com/bhimbbiswa"
+    - "https://bsky.app/profile/bhimbiswa.bsky.social"
+    - "https://www.researchgate.net/profile/Bhim-Biswa"
+    - "https://twitter.com/BhimBBiswa"
 
 # Analytics
 analytics:
