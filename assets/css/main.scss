@@ -62,3 +62,34 @@ a.pub-link.code    { background: #3FA34D; }
 a.pub-link.press   { background: #D55E00; }
 a.pub-link.rh      { background: #7B3294; }
 a.pub-link.chapter { background: #3498DB; }
+
+/* show contact links under the name on phones / narrow windows, instead of the "Follow" dropdown */
+@media (max-width: 1199px) {
+  .author__urls-wrapper {
+    display: block;
+    margin-top: 0.6em;
+  }
+  .author__urls-wrapper button {
+    display: none;
+  }
+  .author__urls {
+    display: flex !important;
+    flex-wrap: wrap;
+    gap: 0.15em 1.1em;
+    position: static;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-shadow: none;
+    background: transparent;
+    z-index: auto;
+  }
+  .author__urls:before,
+  .author__urls:after {
+    display: none !important;
+  }
+  .author__urls a {
+    margin-bottom: 0;
+  }
+}
+
